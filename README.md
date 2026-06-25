@@ -657,7 +657,9 @@ recommendations.forEach(rec => console.log(rec));
 
 ---
 
-## Architecture┌─────────────────────────────────────────────────┐
+## Architecture
+
+┌─────────────────────────────────────────────────┐
 
 │         Core Analysis Engine                     │
 
